@@ -1,24 +1,14 @@
 """
 ISM2411 Lab 13 - First DataFrame - Retail Sales Explorer
 
-Self-Assessment Answers:
-1. Boolean filter in plain English:
-   A boolean filter creates a True/False mask for every row based on a condition
-   (like whether a row's region equals "South"), and then keeps only the rows
-   where the condition evaluates to True.
+**1. Boolean filter in plain English:**
+A boolean filter checks each row to see if it meets a certain condition. It gives each row a True or False result, and only keeps the rows that are True. For example, it could filter a dataset to only show rows where the region is "South."
 
-2. df["revenue"] vs. df[["revenue"]]:
-   df["revenue"] (single brackets) returns a 1D pandas Series containing the column
-   values. df[["revenue"]] (double brackets) returns a 2D DataFrame containing that
-   single column. This matters when you need DataFrame methods or structure (such as
-   passing a list of columns, keeping table formatting, or chaining operations that
-   expect a DataFrame).
+**2. df["revenue"] vs. df[["revenue"]]:**
+Using `df["revenue"]` gives you a pandas Series, which is one-dimensional. Using `df[["revenue"]]` gives you a DataFrame, which is two-dimensional, even though it only contains one column. The difference matters when you need to keep the original table format or use operations that require a DataFrame.
 
-3. Most compelling reason to choose pandas over Excel:
-   Reproducibility and automation—once you write the pandas steps in a script, you
-   can re-run the exact same cleaning, filtering, and export workflow on new or
-   updated datasets in seconds without manual clicking or risking formula/copy-paste
-   mistakes.
+**3. Most compelling reason to choose pandas over Excel:**
+One of the biggest advantages of pandas is that it saves time through automation. Once you create a script, you can reuse the same steps to clean, filter, and organize new datasets without having to do everything manually. This also helps reduce mistakes that can happen when copying and pasting or using formulas in Excel.
 """
 
 # Exercise 1: Load it
